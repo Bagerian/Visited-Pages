@@ -1,5 +1,14 @@
 # Changelog
 
+## v1.3.0 — [NO OH OH (아니야)](https://www.youtube.com/watch?v=xBGTgR1RyV8)
+
+- Redesigned Dashboard & all pages.
+- Added additional functionality in Import & Export.
+- Improved Saved pages and Archive searches, including URLs with or without 'www'.
+- Added a tag cloud and new options to ignore entire duplicate categories.
+- Refined descriptions.
+- Improved Stats presentation, including chart legends and layout refinements.
+
 ## v1.2.0 — [HIGH HEELS (예뻐지게)](https://www.youtube.com/watch?v=0yAN3zJQPUg)
 
 - Link colors rebuilt: saved and Firefox-history links are colored reliably, with a live preview and a list of excluded sites.
