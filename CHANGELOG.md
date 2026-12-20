@@ -1,5 +1,14 @@
 # Changelog
 
+## v1.4.0 — [Hobgoblin (도깨비)](https://www.youtube.com/watch?v=u9OxRFab6o4)
+
+- Added revisit reminders: set a reminder date and time on any saved page, optionally repeating every week, month or quarter.
+- Reminders are included in JSON and CSV export and import, and in search.
+- Better link matching.
+- Exports now include the date and time in the file name.
+- Theme polish: hover colours on buttons fixed across themes, plus colour tweaks to Berry Night and Autumn Orchard.
+- Internal clean-up: site rules now live in their own file.
+
 ## v1.3.0 — [NO OH OH (아니야)](https://www.youtube.com/watch?v=xBGTgR1RyV8)
 
 - Redesigned Dashboard & all pages.
